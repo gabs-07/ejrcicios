@@ -1,0 +1,86 @@
+{
+  "clases": [
+    "saltos_tijera:BIEN",
+    "saltos_tijera:MAL"
+  ],
+  "val": {
+    "precision_ventanas": 0.9147,
+    "precision_videos": 0.9167,
+    "n_ventanas": 340,
+    "n_videos": 36,
+    "por_clase": {
+      "saltos_tijera:BIEN": {
+        "precision": 0.8252,
+        "recall": 0.9672,
+        "f1": 0.8906,
+        "soporte": 122
+      },
+      "saltos_tijera:MAL": {
+        "precision": 0.9797,
+        "recall": 0.8853,
+        "f1": 0.9301,
+        "soporte": 218
+      }
+    },
+    "matriz_confusion_ventanas": [
+      [
+        118,
+        4
+      ],
+      [
+        25,
+        193
+      ]
+    ],
+    "matriz_confusion_videos": [
+      [
+        13,
+        0
+      ],
+      [
+        3,
+        20
+      ]
+    ]
+  },
+  "test": {
+    "precision_ventanas": 0.8943,
+    "precision_videos": 0.9175,
+    "n_ventanas": 2091,
+    "n_videos": 206,
+    "por_clase": {
+      "saltos_tijera:BIEN": {
+        "precision": 0.9309,
+        "recall": 0.8207,
+        "f1": 0.8723,
+        "soporte": 920
+      },
+      "saltos_tijera:MAL": {
+        "precision": 0.8711,
+        "recall": 0.9522,
+        "f1": 0.9098,
+        "soporte": 1171
+      }
+    },
+    "matriz_confusion_ventanas": [
+      [
+        755,
+        165
+      ],
+      [
+        56,
+        1115
+      ]
+    ],
+    "matriz_confusion_videos": [
+      [
+        78,
+        14
+      ],
+      [
+        3,
+        111
+      ]
+    ]
+  }
+}
