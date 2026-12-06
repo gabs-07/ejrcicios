@@ -94,8 +94,17 @@ def load_processed(slot):
 
 
 def available_slots():
-    """Slots (ejercicio_1, ejercicio_2, ...) cuyo dataset procesado ya existe."""
-    return [s for s in config.EXERCISE_SLOTS if processed_path(s).exists()]
+    """Slots (ejercicio_1, ejercicio_2, ...) cuyo dataset procesado existe y tiene videos BIEN y MAL."""
+    slots = []
+    for s in config.EXERCISE_SLOTS:
+        if not processed_path(s).exists():
+            continue
+        quals = {v.get("calidad") for v in load_processed(s).get("videos", [])}
+        if {"BIEN", "MAL"} <= quals:
+            slots.append(s)
+        else:
+            print(f"[datos] Se omite {s}.json: no tiene videos BIEN y MAL")
+    return slots
 
 
 def build_class_names(exercise_keys):

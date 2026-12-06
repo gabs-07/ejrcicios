@@ -98,6 +98,11 @@ def build(exercise_key, videos_dir=None, labels_json=config.LABELS_JSON,
     missing = len(records) - len(todo)
     print(f"[extraer] {exercise_key}: {len(records)} registros en el JSON, "
           f"{len(todo)} con video en {videos_dir}, {missing} sin video (se omiten)")
+    if not todo:
+        print("[extraer] No hay videos de este ejercicio: no se crea ningún archivo.\n"
+              f"          Copia sus videos en {videos_dir}/{exercise_key}/ (con los mismos nombres "
+              "que en el JSON, p. ej. 00228016.mp4) y vuelve a ejecutar.")
+        return None
     if limit:
         todo = todo[:limit]
 
