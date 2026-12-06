@@ -1,0 +1,3302 @@
+[
+ {
+  "video_path": "./sentadilla_propia_bien_0000_subject_001_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0001_subject_002_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0002_subject_003_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0003_subject_004_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0004_subject_005_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0005_subject_006_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0006_subject_007_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0007_subject_008_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0008_subject_009_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0009_subject_010_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0010_subject_011_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0011_subject_012_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0012_subject_013_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0013_subject_014_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0014_subject_015_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0015_subject_016_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0016_subject_017_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0017_subject_018_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0018_subject_019_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0019_subject_020_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0020_subject_021_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0021_subject_022_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0022_subject_023_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0023_subject_024_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0024_subject_026_squat_good_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0025_subject_001_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0026_subject_002_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0027_subject_003_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0028_subject_004_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0029_subject_005_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0030_subject_006_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0031_subject_007_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0032_subject_008_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0033_subject_009_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0034_subject_010_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0035_subject_011_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0036_subject_012_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0037_subject_013_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0038_subject_014_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0039_subject_015_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0040_subject_016_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0041_subject_017_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0042_subject_018_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0043_subject_019_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0044_subject_020_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0045_subject_021_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0046_subject_022_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0047_subject_023_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0048_subject_024_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0049_subject_026_squat_good_front.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0050_subject_001_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0051_subject_002_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0052_subject_003_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0053_subject_004_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0054_subject_005_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0055_subject_006_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0056_subject_007_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0057_subject_008_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0058_subject_009_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0059_subject_010_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0060_subject_011_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0061_subject_012_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0062_subject_013_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0063_subject_014_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0064_subject_015_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0065_subject_016_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0066_subject_017_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0067_subject_018_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0068_subject_019_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0069_subject_020_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0070_subject_021_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0071_subject_022_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0072_subject_023_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0073_subject_024_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_bien_0074_subject_026_squat_good_side.mp4",
+  "labels": [
+   "sentadilla_propia - bien"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0000_subject_001_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0001_subject_002_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0002_subject_003_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0003_subject_004_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0004_subject_005_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0005_subject_006_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0006_subject_007_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0007_subject_008_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0008_subject_009_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0009_subject_010_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0010_subject_011_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0011_subject_012_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0012_subject_013_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0013_subject_014_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0014_subject_015_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0015_subject_016_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0016_subject_017_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0017_subject_018_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0018_subject_019_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0019_subject_020_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0020_subject_021_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0021_subject_022_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0022_subject_023_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0023_subject_024_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0024_subject_026_squat_bad_diagonal.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0025_subject_001_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0026_subject_002_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0027_subject_003_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0028_subject_004_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0029_subject_005_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0030_subject_006_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0031_subject_007_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0032_subject_008_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0033_subject_009_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0034_subject_010_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0035_subject_011_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0036_subject_012_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0037_subject_013_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0038_subject_014_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0039_subject_015_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0040_subject_016_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0041_subject_017_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0042_subject_018_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0043_subject_019_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0044_subject_020_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0045_subject_021_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0046_subject_022_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0047_subject_023_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0048_subject_024_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0049_subject_026_squat_bad_front.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0050_subject_001_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0051_subject_002_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0052_subject_003_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0053_subject_004_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0054_subject_005_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0055_subject_006_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0056_subject_007_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0057_subject_008_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0058_subject_009_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0059_subject_010_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0060_subject_011_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0061_subject_012_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0062_subject_013_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0063_subject_014_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0064_subject_015_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0065_subject_016_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0066_subject_017_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0067_subject_018_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0068_subject_019_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0069_subject_020_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0070_subject_021_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0071_subject_022_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0072_subject_023_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0073_subject_024_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./sentadilla_propia_mal_0074_subject_026_squat_bad_side.mp4",
+  "labels": [
+   "sentadilla_propia - mal"
+  ],
+  "labels_descriptive": [
+   "Sentadilla - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "sentadilla_propia"
+ },
+ {
+  "video_path": "./hombro_bien_0000_subject_001_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0001_subject_002_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0002_subject_003_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0003_subject_004_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0004_subject_005_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0005_subject_006_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0006_subject_007_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0007_subject_008_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0008_subject_009_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0009_subject_010_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0010_subject_011_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0011_subject_012_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0012_subject_013_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0013_subject_014_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0014_subject_015_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0015_subject_016_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0016_subject_017_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0017_subject_018_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0018_subject_019_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0019_subject_020_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0020_subject_021_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0021_subject_022_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0022_subject_023_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0023_subject_024_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0024_subject_026_shoulder_good_diagonal.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0025_subject_001_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0026_subject_002_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0027_subject_003_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0028_subject_004_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0029_subject_005_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0030_subject_006_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0031_subject_007_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0032_subject_008_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0033_subject_009_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0034_subject_010_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0035_subject_011_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0036_subject_012_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0037_subject_013_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0038_subject_014_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0039_subject_015_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0040_subject_016_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0041_subject_017_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0042_subject_018_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0043_subject_019_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0044_subject_020_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0045_subject_021_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0046_subject_022_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0047_subject_023_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0048_subject_024_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0049_subject_026_shoulder_good_front.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0050_subject_001_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0051_subject_002_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0052_subject_003_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0053_subject_004_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0054_subject_005_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0055_subject_006_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0056_subject_007_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0057_subject_008_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0058_subject_009_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0059_subject_010_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0060_subject_011_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0061_subject_012_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0062_subject_013_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0063_subject_014_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0064_subject_015_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0065_subject_016_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0066_subject_017_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0067_subject_018_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0068_subject_019_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0069_subject_020_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0070_subject_021_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0071_subject_022_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0072_subject_023_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0073_subject_024_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_bien_0074_subject_026_shoulder_good_side.mp4",
+  "labels": [
+   "hombro - bien"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - BIEN HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0000_subject_001_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0001_subject_002_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0002_subject_003_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0003_subject_004_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0004_subject_005_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0005_subject_006_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0006_subject_007_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0007_subject_008_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0008_subject_009_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0009_subject_010_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0010_subject_011_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0011_subject_012_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0012_subject_013_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0013_subject_014_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0014_subject_015_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0015_subject_016_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0016_subject_017_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0017_subject_018_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0018_subject_019_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0019_subject_020_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0020_subject_021_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0021_subject_022_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0022_subject_023_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0023_subject_024_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0024_subject_026_shoulder_bad_diagonal.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0025_subject_001_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0026_subject_002_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0027_subject_003_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0028_subject_004_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0029_subject_005_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0030_subject_006_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0031_subject_007_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0032_subject_008_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0033_subject_009_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0034_subject_010_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0035_subject_011_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0036_subject_012_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0037_subject_013_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0038_subject_014_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0039_subject_015_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0040_subject_016_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0041_subject_017_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0042_subject_018_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0043_subject_019_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0044_subject_020_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0045_subject_021_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0046_subject_022_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0047_subject_023_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0048_subject_024_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0049_subject_026_shoulder_bad_front.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0050_subject_001_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0051_subject_002_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0052_subject_003_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0053_subject_004_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0054_subject_005_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0055_subject_006_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0056_subject_007_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0057_subject_008_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0058_subject_009_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0059_subject_010_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0060_subject_011_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0061_subject_012_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0062_subject_013_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0063_subject_014_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0064_subject_015_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0065_subject_016_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0066_subject_017_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "test",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0067_subject_018_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0068_subject_019_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0069_subject_020_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0070_subject_021_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0071_subject_022_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0072_subject_023_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0073_subject_024_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ },
+ {
+  "video_path": "./hombro_mal_0074_subject_026_shoulder_bad_side.mp4",
+  "labels": [
+   "hombro - mal"
+  ],
+  "labels_descriptive": [
+   "Press de hombro - MAL HECHO"
+  ],
+  "split": "train",
+  "ejercicio": "hombro"
+ }
+]

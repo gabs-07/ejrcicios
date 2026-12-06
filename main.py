@@ -44,6 +44,11 @@ def cmd_extraer(args):
           limit=args.limite, overwrite=args.sobrescribir)
 
 
+def cmd_agregar(args):
+    from src.add_exercise import add_exercise
+    add_exercise(args.ejercicio, args.nombre, args.carpeta, test_fraction=args.test)
+
+
 def cmd_entrenar(args):
     from src.train import train
     train(hidden=args.ocultas, epochs=args.epocas, lr=args.lr, batch_size=args.lote,
@@ -82,6 +87,13 @@ def main():
     e.add_argument("--limite", type=int, default=None, help="Procesar solo N videos (prueba rápida)")
     e.add_argument("--sobrescribir", action="store_true", help="Empezar de cero en vez de reanudar")
     e.set_defaults(func=cmd_extraer)
+
+    g = sp.add_parser("agregar", help="Agrega un ejercicio nuevo con tus videos (bien/mal)")
+    g.add_argument("--ejercicio", required=True)
+    g.add_argument("--nombre", required=True)
+    g.add_argument("--carpeta", required=True)
+    g.add_argument("--test", type=float, default=0.2)
+    g.set_defaults(func=cmd_agregar)
 
     t = sp.add_parser("entrenar", help="Entrena la MLP")
     t.add_argument("--ocultas", type=int, nargs="+", default=config.HIDDEN_LAYERS)

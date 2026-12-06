@@ -139,3 +139,26 @@ CAMERA_INDEX = 0
 PREDICT_EVERY = 3        # predecir cada N fotogramas muestreados
 EMA_ALPHA = 0.5          # suavizado exponencial de probabilidades (0 = sin suavizar)
 CONFIDENCE_THRESHOLD = 0.60
+
+# ---------------------------------------------------------------------------
+# Ejercicios propios (agregados con:  python main.py agregar ...)
+#   Se registran en datasets/etiquetas/ejercicios_propios.json y se cargan
+#   aquí automáticamente: no hace falta editar este archivo.
+# ---------------------------------------------------------------------------
+CUSTOM_EXERCISES_JSON = DATASETS_DIR / "etiquetas" / "ejercicios_propios.json"
+CUSTOM_LABELS_JSON = DATASETS_DIR / "etiquetas" / "etiquetas_propias.json"
+
+
+def _load_custom_exercises():
+    import json
+    if not CUSTOM_EXERCISES_JSON.exists():
+        return
+    with open(CUSTOM_EXERCISES_JSON, encoding="utf-8") as f:
+        custom = json.load(f)
+    for key, info in custom.items():
+        EXERCISES[key] = {"nombre": info["nombre"], "mal": ["mal"], "umbrales_mal": {},
+                          "bien": ["bien"], "umbrales_bien": {}}
+        EXERCISE_SLOTS[info["slot"]] = key
+
+
+_load_custom_exercises()

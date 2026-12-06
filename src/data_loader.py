@@ -31,7 +31,11 @@ _NUM_RE = re.compile(r"^([a-z_]+)=([0-9.]+)")
 # ---------------------------------------------------------------------------
 def load_labels_json(path=config.LABELS_JSON):
     with open(path, encoding="utf-8") as f:
-        return json.load(f)
+        records = json.load(f)
+    if config.CUSTOM_LABELS_JSON.exists():
+        with open(config.CUSTOM_LABELS_JSON, encoding="utf-8") as f:
+            records += json.load(f)
+    return records
 
 
 def _suffixes(labels):
