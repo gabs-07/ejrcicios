@@ -129,7 +129,7 @@ def load_dataset(slots=None, val_fraction=config.VAL_FRACTION, seed=config.SEED,
           "train": (X, y, video_ids), "val": (...), "test": (...),
           "class_names": [...], "exercise_keys": [...]
         }
-    X: (N, 190) vectores de ventana; y: índices de clase.
+    X: (N, 265) vectores de ventana; y: índices de clase.
     """
     slots = slots or available_slots()
     if not slots:

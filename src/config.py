@@ -46,8 +46,8 @@ LANDMARK_IDS = list(LANDMARKS.values())
 # Muestreo temporal y ventanas
 # ---------------------------------------------------------------------------
 SAMPLE_FPS = 15          # fotogramas por segundo que se analizan (videos y cámara)
-WINDOW_SIZE = 30         # fotogramas por ventana  -> 2 s a 15 fps
-WINDOW_STRIDE = 5        # desplazamiento entre ventanas al crear el dataset
+WINDOW_SIZE = 45         # fotogramas por ventana  -> 3 s a 15 fps
+WINDOW_STRIDE = 10       # desplazamiento entre ventanas al crear el dataset
 MIN_VALID_FRACTION = 0.7 # % mínimo de fotogramas con persona detectada en una ventana
 
 # ---------------------------------------------------------------------------
@@ -55,6 +55,10 @@ MIN_VALID_FRACTION = 0.7 # % mínimo de fotogramas con persona detectada en una 
 #   EXERCISE_SLOTS : archivo procesado -> clave del ejercicio
 #   EXERCISES      : nombre visible y regla para convertir las etiquetas
 #                    originales del JSON en BIEN HECHO / MAL HECHO.
+#
+# "caracteristicas" (opcional): qué usa su MLP de calidad -> "2d" (por defecto),
+#   "invariante" (sin coordenadas x/y, con 3D; mejor si hay videos desde varios
+#   ángulos), "3d" o "todo".
 #
 # Regla (se aplica en este orden sobre el texto después de " - "):
 #   1. si alguna etiqueta está en "mal"                     -> MAL
@@ -72,6 +76,7 @@ EXERCISE_SLOTS = {
 EXERCISES = {
     "saltos_tijera": {
         "nombre": "Saltos de tijera",
+        "caracteristicas": "2d",
         "mal": ["not jumping", "opposite", "puppet dance", "not synchronized"],
         "umbrales_mal": {"arms_rom": 2.0, "legs_rom": 1.0},
         "bien": [],
@@ -79,6 +84,7 @@ EXERCISES = {
     },
     "sentadilla": {
         "nombre": "Sentadilla",
+        "caracteristicas": "2d",
         "mal": ["shallow", "shallow squat", "shallow squat no jump", "no squat", "no jump",
                 "knees over toes", "knee over toes", "knees inwards", "inward knees",
                 "back not straight", "leaning forward", "insufficient", "losing balance",
@@ -90,6 +96,7 @@ EXERCISES = {
     },
     "lagartija": {
         "nombre": "Lagartija",
+        "caracteristicas": "2d",
         "mal": ["elevated hips", "high hips", "hips too low", "hips too high",
                 "hips too high during pushup phase", "butt sinking", "rounded back",
                 "shallow", "shallow pushup", "no pushup", "child pose cheat", "sloppy",
@@ -103,6 +110,7 @@ EXERCISES = {
     },
     "zancada": {
         "nombre": "Zancada",
+        "caracteristicas": "2d",
         "mal": ["not bending back leg", "leaning forward", "upper body leaning forward",
                 "losing balance", "bending knee too far forward",
                 "front knee going forward over toes", "knee over toe", "knee over toes",
@@ -123,13 +131,22 @@ QUALITY_TEXT = {"BIEN": "BIEN HECHO", "MAL": "MAL HECHO"}
 # ---------------------------------------------------------------------------
 SEED = 42
 VAL_FRACTION = 0.15      # parte del split "train" del JSON reservada para validación
-HIDDEN_LAYERS = [128, 64]
+
+# MLP de calidad (una por ejercicio, decide BIEN / MAL)
+HIDDEN_LAYERS = [64]
 DROPOUT = 0.3
-L2_LAMBDA = 1e-4
+L2_LAMBDA = 1e-3
+
+# MLP de ejercicio (decide cuál ejercicio es; tarea más fácil)
+EXERCISE_HIDDEN = [64]
+EXERCISE_DROPOUT = 0.3
+EXERCISE_L2 = 1e-3
+
 LEARNING_RATE = 1e-3
 BATCH_SIZE = 64
-EPOCHS = 200
-EARLY_STOPPING_PATIENCE = 25
+EPOCHS = 150
+EARLY_STOPPING_PATIENCE = 15
+MIN_EPOCHS = 20          # la parada temprana no puede elegir una época anterior a esta
 FLIP_AUGMENTATION = True # duplica el entrenamiento con espejo horizontal (izq <-> der)
 
 # ---------------------------------------------------------------------------
@@ -138,7 +155,10 @@ FLIP_AUGMENTATION = True # duplica el entrenamiento con espejo horizontal (izq <
 CAMERA_INDEX = 0
 PREDICT_EVERY = 3        # predecir cada N fotogramas muestreados
 EMA_ALPHA = 0.5          # suavizado exponencial de probabilidades (0 = sin suavizar)
-CONFIDENCE_THRESHOLD = 0.60
+CONFIDENCE_THRESHOLD = 0.60      # por debajo, el veredicto se muestra en amarillo
+EXERCISE_CONFIDENCE_THRESHOLD = 0.60  # por debajo: "Ejercicio no reconocido"
+RELIABLE_QUALITY_ACCURACY = 0.70 # si el BIEN/MAL de un ejercicio acertó menos en prueba -> "poco confiable"
+MOTION_THRESHOLD_FACTOR = 0.5    # umbral de "quieto" = factor x percentil 5 del movimiento en entrenamiento
 
 # ---------------------------------------------------------------------------
 # Ejercicios propios (agregados con:  python main.py agregar ...)
@@ -157,7 +177,8 @@ def _load_custom_exercises():
         custom = json.load(f)
     for key, info in custom.items():
         EXERCISES[key] = {"nombre": info["nombre"], "mal": ["mal"], "umbrales_mal": {},
-                          "bien": ["bien"], "umbrales_bien": {}}
+                          "bien": ["bien"], "umbrales_bien": {},
+                          "caracteristicas": info.get("caracteristicas", "invariante")}
         EXERCISE_SLOTS[info["slot"]] = key
 
 

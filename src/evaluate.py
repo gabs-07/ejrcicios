@@ -15,8 +15,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 from . import config
-from .data_loader import load_dataset, standardize
-from .mlp_model import MLP
+from .data_loader import load_dataset
+from .mlp_model import ExerciseModel
 
 
 def confusion_matrix(y_true, y_pred, n):
@@ -72,8 +72,8 @@ def _video_level(probs, y, ids):
 
 
 def evaluate(weights_path=config.WEIGHTS_PATH, data=None):
-    model, meta = MLP.load(weights_path)
-    class_names = list(meta["class_names"])
+    model = ExerciseModel.load(weights_path)
+    class_names = model.class_names
     if data is None:
         data = load_dataset(seed=config.SEED, verbose=False)
     if list(data["class_names"]) != class_names:
@@ -89,7 +89,7 @@ def evaluate(weights_path=config.WEIGHTS_PATH, data=None):
         if len(y) == 0:
             print(f"[evaluar] {split}: sin datos")
             continue
-        probs = model.predict_proba(standardize(X, meta["mean"], meta["std"]))
+        probs = model.predict_proba(X)
         pred = probs.argmax(axis=1)
         cm = confusion_matrix(y, pred, n)
         vt, vp = _video_level(probs, y, ids)
@@ -103,6 +103,18 @@ def evaluate(weights_path=config.WEIGHTS_PATH, data=None):
             "matriz_confusion_ventanas": cm.tolist(),
             "matriz_confusion_videos": vcm.tolist(),
         }
+        # Detalle por tarea: ¿acierta el ejercicio? y, dentro de cada ejercicio, ¿BIEN/MAL?
+        res["precision_ejercicio"] = round(float((pred // 2 == y // 2).mean()), 4)
+        res["precision_calidad_por_ejercicio"] = {}
+        for i, e in enumerate(model.exercise_keys):
+            m = (y // 2) == i
+            if m.any():
+                pq = probs[m, 2 * i:2 * i + 2].argmax(axis=1)
+                vt_e = [(probs[m][ids[m] == u, 2 * i:2 * i + 2].mean(0).argmax() == y[m][ids[m] == u][0] % 2)
+                        for u in np.unique(ids[m])]
+                res["precision_calidad_por_ejercicio"][e] = {
+                    "ventanas": round(float((pq == y[m] % 2).mean()), 4),
+                    "videos": round(float(np.mean(vt_e)), 4)}
         results[split] = res
         name = "Validación" if split == "val" else "Prueba"
         print(f"\n[evaluar] {name}: precisión por ventana {res['precision_ventanas']*100:.2f}% "
@@ -111,11 +123,22 @@ def evaluate(weights_path=config.WEIGHTS_PATH, data=None):
         for c, m in res["por_clase"].items():
             print(f"   {c:28s} {m['precision']*100:8.1f}% {m['recall']*100:6.1f}% "
                   f"{m['f1']:6.3f} {m['soporte']:6d}")
+        print(f"   -> reconoce el ejercicio: {res['precision_ejercicio']*100:.1f}% de las ventanas")
+        for e, r in res["precision_calidad_por_ejercicio"].items():
+            print(f"   -> BIEN/MAL en {config.EXERCISES[e]['nombre']:18s}: "
+                  f"{r['ventanas']*100:5.1f}% por ventana | {r['videos']*100:5.1f}% por video")
         if split == "test":
             plot_confusion(cm, class_names, config.RESULTS_DIR / "confusion_matrix.png",
                            "Matriz de confusión (prueba, por ventana)")
             plot_confusion(vcm, class_names, config.RESULTS_DIR / "confusion_matrix_videos.png",
                            "Matriz de confusión (prueba, por video)")
+
+    # Guarda en el modelo qué tan confiable es el BIEN/MAL de cada ejercicio
+    # (precisión por video en prueba); la cámara lo usa para avisar al usuario.
+    if "test" in results:
+        model.meta["precision_calidad_test"] = {
+            e: r["videos"] for e, r in results["test"]["precision_calidad_por_ejercicio"].items()}
+        model.save(weights_path)
 
     with open(config.RESULTS_DIR / "metrics.json", "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2, ensure_ascii=False)

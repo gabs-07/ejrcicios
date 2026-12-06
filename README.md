@@ -67,73 +67,96 @@ Para sentadilla, lagartija y zancada ya hay reglas iniciales (`no obvious issue`
 video .mp4 ──OpenCV──> fotogramas (muestreo a 15 fps)
           ──MediaPipe Pose──> 33 landmarks ──> 12 articulaciones (x, y, z, visibilidad)
           ──> datasets/ejercicio_N.json  (coordenadas crudas + BIEN/MAL + split)
-          ──> ventanas deslizantes de 30 fotogramas (2 s), paso 5
-          ──> vector de 190 características ──> MLP
+          ──> ventanas deslizantes de 45 fotogramas (3 s)
+          ──> vector de 265 características ──> MLPs
 ```
 
 Articulaciones: hombros (11, 12), codos (13, 14), muñecas (15, 16),
 caderas (23, 24), rodillas (25, 26), tobillos (27, 28).
 
-## 3. Características de entrada de la MLP (190)
+## 3. Características de entrada (265 por ventana)
 
-**Por fotograma (37):**
+**Por fotograma (52):**
 * 24 coordenadas (x, y) centradas en el punto medio de las caderas y divididas
   por la longitud del torso → no importa dónde esté la persona ni a qué distancia.
-* 8 ángulos: codos, hombros (apertura del brazo), caderas y rodillas, izq. y der.
+* 8 ángulos 2D: codos, hombros, caderas y rodillas, izq. y der.
 * 4 distancias normalizadas: muñecas, codos, rodillas, tobillos.
-* 1 altura de cadera (para medir el rebote del salto).
+* 1 altura de cadera (rebote del salto).
+* 15 medidas 3D (usan también la profundidad z): 8 ángulos y 4 distancias en 3D,
+  inclinación del tronco, separación rodillas/tobillos y altura de las muñecas.
+  Cambian menos con el ángulo de la cámara.
 
-**Por ventana de 2 s (190):** media, desviación, mínimo, máximo y velocidad media
-de cada una de las 37 (185) + 5 correlaciones de coordinación (brazo vs apertura de
-piernas, izquierda vs derecha). Las correlaciones permiten detectar errores
-como `opposite`, que las estadísticas por separado no distinguen.
+**Por ventana de 3 s:** percentiles 10/50/90, desviación y velocidad media de cada
+una de las 52 (260) + 5 correlaciones de coordinación (brazos vs piernas,
+izquierda vs derecha).
 
-Como la MLP no tiene memoria, resumir la ventana así le da información del
-**movimiento** y no solo de una postura congelada.
+Cada MLP de calidad usa el subconjunto que mejor le funciona
+(`"caracteristicas"` en `config.EXERCISES`):
 
-Aumentación: cada video de entrenamiento se duplica en espejo (izquierda ↔ derecha),
-lo que además hace al modelo robusto al efecto espejo de la cámara web.
+| Subconjunto | Qué incluye | Se usa en |
+|---|---|---|
+| `2d` | todo menos 3D (190) | saltos de tijera (videos de frente; la z de MediaPipe es ruidosa) |
+| `invariante` | ángulos, distancias, 3D, correlaciones; sin coordenadas x/y (145) | ejercicios propios grabados desde varios ángulos |
+| `3d` / `todo` | solo 3D (75) / las 265 | opcionales |
 
-## 4. Arquitectura neuronal
+Aumentación: cada video de entrenamiento se duplica en espejo (izquierda ↔ derecha).
+
+## 4. Arquitectura neuronal (modelo jerárquico)
 
 ```
-Entrada 190 ─> Densa 128 + ReLU + Dropout 0.3
-           ─> Densa 64  + ReLU + Dropout 0.3
-           ─> Densa 2·E + Softmax          (E = número de ejercicios cargados)
+                ┌─> MLP de EJERCICIO  265 → 64 (ReLU) → E (Softmax)   ¿qué ejercicio es?
+ventana (265) ──┤
+                └─> MLP de CALIDAD por ejercicio  n → 64 (ReLU) → 2   ¿BIEN o MAL?
+
+P(ejercicio e, calidad q) = P(e) · P(q | e)
 ```
 
-* Inicialización He aleatoria; sesgos en cero.
-* Pérdida: entropía cruzada categórica con pesos por clase + L2 (1e-4).
-* Optimizador Adam (lr 1e-3), mini-lotes de 64, hasta 200 épocas,
-  parada temprana (paciencia 25) restaurando la mejor época.
-* Normalización z-score calculada solo con entrenamiento y guardada con el modelo.
+Separar las tareas ayuda: reconocer el ejercicio es fácil y usa todas las
+características; cada red de calidad se especializa en su ejercicio.
+Todas son la MLP de `src/mlp_model.py` (NumPy, inicialización He, ReLU,
+dropout 0.3, entropía cruzada con pesos por clase + L2 1e-3, Adam lr 1e-3,
+lotes de 64, mínimo 20 épocas y parada temprana con paciencia 15).
+
+* Normalización z-score calculada solo con entrenamiento.
 * División: **test** = split `test` del JSON; **validación** = 15 % de los videos
-  de `train` (estratificado y **por video**, para que ventanas de un mismo video
-  no queden en dos conjuntos).
+  de `train` (por video, para que un mismo video no quede en dos conjuntos).
+* Todo se guarda en `models/mlp_weights.npz`, incluida la precisión de prueba de
+  cada ejercicio, que la cámara usa para avisar si un veredicto es poco confiable.
 
-Todo está en `src/mlp_model.py` (~170 líneas de NumPy).
+## 5. Integración de los ejercicios
 
-## 5. Integración de los tres ejercicios
+* `config.EXERCISE_SLOTS` asigna `ejercicio_1/2/3` a los ejercicios del JSON;
+  los propios (`python main.py agregar ...`) toman `ejercicio_4`, `ejercicio_5`, ...
+* Al entrenar se cargan **todos** los `ejercicio_N.json` que existan.
+* En la cámara:
+  * **Esperando movimiento**: si estás quieto (umbral aprendido de los datos).
+  * **Ejercicio no reconocido**: si la MLP de ejercicio tiene < 60 % de confianza.
+  * **BIEN / MAL HECHO** con su confianza; en amarillo y "poco confiable" si ese
+    ejercicio acertó menos del 70 % en prueba.
 
-Es **un único modelo** con 2 clases por ejercicio:
+## 6. Resultados actuales (prueba)
 
-```
-saltos_tijera:BIEN, saltos_tijera:MAL, sentadilla:BIEN, sentadilla:MAL, lagartija:BIEN, lagartija:MAL
-```
+| Tarea | Precisión |
+|---|---|
+| Reconocer el ejercicio (3 ejercicios) | **98.5 %** de las ventanas |
+| BIEN/MAL saltos de tijera | **90.4 %** por ventana, 91.8 % por video |
+| BIEN/MAL sentadilla (propia) | 56 % — poco confiable |
+| BIEN/MAL press de hombro (propio) | 52 % — poco confiable |
 
-* `config.EXERCISE_SLOTS` asigna `ejercicio_1/2/3` a cada ejercicio.
-* `python main.py extraer --ejercicio sentadilla` genera `datasets/ejercicio_2.json`.
-* Al entrenar se cargan **todos** los `ejercicio_N.json` que existan; la capa de
-  salida crece sola (2 → 4 → 6 neuronas).
-* En tiempo real: ejercicio = el que suma más probabilidad (BIEN + MAL);
-  calidad = la más probable dentro de ese ejercicio.
+En sentadilla y hombro, los videos *good* y *bad* casi no se distinguen con
+landmarks 2D/3D: 25 personas, 3 ángulos de cámara y diferencias sutiles. Con
+validación por persona, ninguna variante probada (ventanas de 2–6 s, 3D,
+redes de 16 a 128 neuronas, más regularización) superó ~65 % (sentadilla) y
+~60 % (hombro). Para mejorarlos hacen falta más datos o etiquetas del error
+concreto de cada video (rodillas hacia dentro, codos abiertos, rango incompleto…).
 
-El JSON incluye un 4º ejercicio (zancada). Para usarlo en lugar de otro, cambia
-su nombre en `EXERCISE_SLOTS`.
+## 7. Agregar ejercicios propios
 
-> Con un solo ejercicio cargado, la red solo decide BIEN/MAL y el nombre del
-> ejercicio será siempre "Saltos de tijera". El reconocimiento del ejercicio
-> empieza a funcionar al agregar el segundo dataset.
+1. Organiza los videos en `bien/` y `mal/` (o `good/` y `bad/`; pueden tener
+   subcarpetas, p. ej. `front/`, `side/`).
+2. `python main.py agregar --ejercicio curl_biceps --nombre "Curl de biceps" --carpeta ~/Downloads/curl`
+3. `python main.py extraer --ejercicio curl_biceps`
+4. `python main.py entrenar`
 
 ---
 
@@ -226,7 +249,7 @@ exercise_detector/
 ## Consejos
 
 * Colócate de frente a la cámara con el cuerpo completo visible (de tobillos a manos).
-* El veredicto aparece después de ~2 s de movimiento (lo que dura una ventana).
+* El veredicto aparece después de ~3 s de movimiento (lo que dura una ventana).
 * Si el resultado fluctúa, sube `EMA_ALPHA` en `config.py`; si tarda en reaccionar, bájalo.
-* Con pocos videos (238 de entrenamiento) es normal cierto sobreajuste; prueba
-  `--ocultas 64 32` o `--dropout 0.4` si la validación queda muy por debajo del entrenamiento.
+* Si la validación queda muy por debajo del entrenamiento (sobreajuste), prueba
+  redes de calidad más chicas o más regularizadas: `--ocultas 32 --dropout 0.4 --l2 0.01`.

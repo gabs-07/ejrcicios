@@ -2,8 +2,8 @@
 Detección en tiempo real con la cámara web (o con un archivo de video).
 
 Flujo por fotograma:
-  cámara -> MediaPipe (landmarks) -> 12 articulaciones -> búfer de 2 s
-  -> vector de 190 características -> MLP propia -> suavizado -> pantalla
+  cámara -> MediaPipe (landmarks) -> 12 articulaciones -> búfer de 4 s
+  -> vector de 265 características -> MLP propia -> suavizado -> pantalla
 
 Teclas:  q / ESC = salir   r = reiniciar búfer   m = activar/desactivar espejo
 """
@@ -16,8 +16,7 @@ import numpy as np
 
 from . import config
 from . import feature_extractor as fe
-from .data_loader import standardize
-from .mlp_model import MLP
+from .mlp_model import ExerciseModel
 from .pose_detector import PoseDetector, draw_skeleton, select_landmarks
 
 GREEN = (60, 200, 60)
@@ -28,26 +27,33 @@ GRAY = (170, 170, 170)
 
 
 class ExerciseClassifier:
-    """Carga los pesos guardados y clasifica ventanas de landmarks."""
+    """Carga el modelo guardado (MLP de ejercicio + MLPs de calidad) y clasifica ventanas."""
 
     def __init__(self, weights_path=config.WEIGHTS_PATH):
         if not weights_path.exists():
             raise FileNotFoundError(
                 f"No existe {weights_path}. Entrena primero:  python main.py entrenar")
-        self.model, meta = MLP.load(weights_path)
-        self.mean, self.std = meta["mean"], meta["std"]
-        self.class_names = list(meta["class_names"])
-        self.exercise_keys = list(meta["exercise_keys"])
+        self.model = ExerciseModel.load(weights_path)
+        meta = self.model.meta
+        self.class_names = self.model.class_names
+        self.exercise_keys = self.model.exercise_keys
         self.window_size = int(meta.get("window_size", config.WINDOW_SIZE))
         self.sample_fps = float(meta.get("sample_fps", config.SAMPLE_FPS))
+        self.motion_threshold = float(meta.get("motion_threshold", 0.0))
+        self.quality_accuracy = meta.get("precision_calidad_test", {})
 
     def predict(self, landmark_window, aspect):
-        """landmark_window: lista de (12,4) o None. Devuelve probabilidades o None."""
+        """
+        landmark_window: lista de (12,4) o None.
+        Devuelve (probabilidades, estado) con estado en {"ok", "quieto", "invalido"}.
+        """
         ff = fe.sequence_frame_features(landmark_window, aspect)
         vec = fe.window_features(ff)
         if vec is None:
-            return None
-        return self.model.predict_proba(standardize(vec[None, :], self.mean, self.std))[0]
+            return None, "invalido"
+        if fe.motion_level(ff) < self.motion_threshold:
+            return None, "quieto"
+        return self.model.predict_proba(vec[None, :])[0], "ok"
 
     def interpret(self, probs):
         """
@@ -89,16 +95,29 @@ def draw_panel(img, clf, probs, state, fps, buf_fill):
 
     if state == "sin_persona":
         _text(img, "No se detecta a la persona", (25, 45), 0.7, YELLOW, bg=False)
+    elif state == "quieto":
+        _text(img, "Esperando movimiento...", (25, 45), 0.7, YELLOW, bg=False)
+        _text(img, "Empieza el ejercicio", (25, 80), 0.6, GRAY, 1, bg=False)
     elif state == "cargando" or probs is None:
         _text(img, f"Analizando movimiento... {int(buf_fill*100)}%", (25, 45), 0.7, YELLOW, bg=False)
     if probs is not None and state == "ok":
         ex, q, conf_ex, conf_q, conf_cls = clf.interpret(probs)
+        if conf_ex < config.EXERCISE_CONFIDENCE_THRESHOLD:
+            _text(img, "Ejercicio no reconocido", (25, 45), 0.75, YELLOW, bg=False)
+            _text(img, f"(mas parecido: {config.EXERCISES[ex]['nombre']} {conf_ex*100:.0f}%)",
+                  (25, 80), 0.55, GRAY, 1, bg=False)
+            return _footer(img, fps)
         color = GREEN if q == "BIEN" else RED
-        if conf_cls < config.CONFIDENCE_THRESHOLD:
+        acc = clf.quality_accuracy.get(ex)
+        unreliable = acc is not None and acc < config.RELIABLE_QUALITY_ACCURACY
+        if conf_q < config.CONFIDENCE_THRESHOLD or unreliable:
             color = YELLOW
         _text(img, f"Ejercicio: {config.EXERCISES[ex]['nombre']}", (25, 45), 0.75, WHITE, bg=False)
         _text(img, config.QUALITY_TEXT[q], (25, 90), 1.2, color, 3, bg=False)
-        _text(img, f"Confianza: {conf_cls*100:.1f}%", (25, 125), 0.7, color, bg=False)
+        if unreliable:
+            _text(img, f"Poco confiable (acierta {acc*100:.0f}% en prueba)", (25, 125), 0.55, YELLOW, 1, bg=False)
+        else:
+            _text(img, f"Confianza: {conf_q*100:.1f}%", (25, 125), 0.7, color, bg=False)
     if probs is not None:
         for i, c in enumerate(clf.class_names):
             ex, q = c.split(":")
@@ -111,6 +130,11 @@ def draw_panel(img, clf, probs, state, fps, buf_fill):
                           GREEN if q == "BIEN" else RED, -1)
             cv2.putText(img, f"{probs[i]*100:4.0f}%", (x1 - 45, y + 12),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.4, WHITE, 1, cv2.LINE_AA)
+    return _footer(img, fps)
+
+
+def _footer(img, fps):
+    h, w = img.shape[:2]
     _text(img, f"FPS: {fps:4.1f}", (w - 130, h - 15), 0.55, GRAY, 1)
     _text(img, "q: salir  r: reiniciar  m: espejo", (15, h - 15), 0.5, GRAY, 1)
     return img
@@ -164,8 +188,10 @@ def run(source=None, mirror=None, weights_path=config.WEIGHTS_PATH, window_name=
                     state = "cargando"
                 elif n_samples % config.PREDICT_EVERY == 0:
                     aspect = frame.shape[1] / frame.shape[0]
-                    p = clf.predict(list(buffer), aspect)
-                    if p is not None:
+                    p, st = clf.predict(list(buffer), aspect)
+                    if st == "quieto":
+                        state, probs_ema = "quieto", None
+                    elif p is not None:
                         a = config.EMA_ALPHA
                         probs_ema = p if probs_ema is None else a * probs_ema + (1 - a) * p
                         state = "ok"

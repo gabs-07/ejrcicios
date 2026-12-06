@@ -1,7 +1,7 @@
 """
 Perceptrón multicapa (MLP) implementado desde cero con NumPy.
 
-  entrada (190) -> [Densa + ReLU + Dropout] x k -> Densa -> Softmax
+  entrada (265) -> [Densa + ReLU + Dropout] x k -> Densa -> Softmax
 
 * Inicialización aleatoria He (pesos ~ N(0, 2/fan_in)), sesgos en cero.
 * Pérdida: entropía cruzada categórica (con pesos por clase opcionales)
@@ -171,3 +171,93 @@ class Adam:
             self.vb[i] = self.b2 * self.vb[i] + (1 - self.b2) * gb[i] ** 2
             self.model.W[i] -= self.lr * (self.mW[i] / c1) / (np.sqrt(self.vW[i] / c2) + self.eps)
             self.model.b[i] -= self.lr * (self.mb[i] / c1) / (np.sqrt(self.vb[i] / c2) + self.eps)
+
+
+# ---------------------------------------------------------------------------
+# Modelo jerárquico: 1 MLP que reconoce el ejercicio + 1 MLP de calidad
+# (BIEN / MAL) especializada para cada ejercicio. Todas son la MLP de arriba.
+#   P(ejercicio e, calidad q) = P(e) * P(q | e)
+# ---------------------------------------------------------------------------
+def _to_arrays(model, prefix):
+    out = {f"{prefix}W{i}": W for i, W in enumerate(model.W)}
+    out.update({f"{prefix}b{i}": b for i, b in enumerate(model.b)})
+    out[f"{prefix}layer_sizes"] = np.array(model.layer_sizes)
+    return out
+
+
+def _from_arrays(data, prefix):
+    sizes = data[f"{prefix}layer_sizes"].tolist()
+    m = MLP(sizes)
+    m.W = [data[f"{prefix}W{i}"] for i in range(len(sizes) - 1)]
+    m.b = [data[f"{prefix}b{i}"] for i in range(len(sizes) - 1)]
+    return m
+
+
+class ExerciseModel:
+    """Conjunto de MLPs que se guarda en un solo archivo .npz."""
+
+    def __init__(self, exercise_keys, mean, std, exercise_mlp, quality_mlps, quality_cols=None,
+                 meta=None):
+        self.exercise_keys = list(exercise_keys)
+        self.mean, self.std = mean, std
+        self.exercise_mlp = exercise_mlp      # None si solo hay un ejercicio
+        self.quality_mlps = quality_mlps      # {clave_ejercicio: MLP binaria}
+        # columnas del vector de ventana que usa cada MLP de calidad
+        self.quality_cols = quality_cols or {e: np.arange(len(mean)) for e in self.exercise_keys}
+        self.meta = meta or {}
+
+    @property
+    def class_names(self):
+        return [f"{e}:{q}" for e in self.exercise_keys for q in ("BIEN", "MAL")]
+
+    def _norm(self, X):
+        X = np.asarray(X, dtype=np.float64)
+        if X.ndim == 1:
+            X = X[None, :]
+        return (X - self.mean) / self.std
+
+    def exercise_proba(self, X):
+        Xn = self._norm(X)
+        if self.exercise_mlp is None:
+            return np.ones((len(Xn), 1))
+        return self.exercise_mlp.predict_proba(Xn)
+
+    def predict_proba(self, X):
+        """Probabilidades de las 2·E clases (ejercicio:BIEN, ejercicio:MAL, ...)."""
+        Xn = self._norm(X)
+        pe = self.exercise_proba(X)
+        out = np.zeros((len(Xn), 2 * len(self.exercise_keys)))
+        for i, e in enumerate(self.exercise_keys):
+            pq = self.quality_mlps[e].predict_proba(Xn[:, self.quality_cols[e]])
+            out[:, 2 * i:2 * i + 2] = pe[:, i:i + 1] * pq
+        return out
+
+    def predict(self, X):
+        return self.predict_proba(X).argmax(axis=1)
+
+    def save(self, path):
+        arrays = {"mean": self.mean, "std": self.std}
+        if self.exercise_mlp is not None:
+            arrays.update(_to_arrays(self.exercise_mlp, "ej__"))
+        for e, m in self.quality_mlps.items():
+            arrays.update(_to_arrays(m, f"cal_{e}__"))
+            arrays[f"cal_{e}__cols"] = np.asarray(self.quality_cols[e])
+        arrays["config_json"] = np.array(json.dumps(
+            {"tipo": "jerarquico", "exercise_keys": self.exercise_keys,
+             "class_names": self.class_names, **self.meta}, ensure_ascii=False))
+        np.savez(path, **arrays)
+
+    @classmethod
+    def load(cls, path):
+        data = np.load(path, allow_pickle=False)
+        cfg = json.loads(str(data["config_json"]))
+        if cfg.get("tipo") != "jerarquico":
+            raise RuntimeError(f"{path} es de la versión anterior del modelo. Vuelve a entrenar: "
+                               "python main.py entrenar")
+        keys = cfg.pop("exercise_keys")
+        cfg.pop("class_names", None)
+        cfg.pop("tipo", None)
+        ex = _from_arrays(data, "ej__") if "ej__layer_sizes" in data.files else None
+        qual = {e: _from_arrays(data, f"cal_{e}__") for e in keys}
+        cols = {e: data[f"cal_{e}__cols"] for e in keys}
+        return cls(keys, data["mean"], data["std"], ex, qual, cols, cfg)

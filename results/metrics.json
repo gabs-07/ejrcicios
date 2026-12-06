@@ -8,272 +8,128 @@
     "hombro:MAL"
   ],
   "val": {
-    "precision_ventanas": 0.5203,
-    "precision_videos": 0.6528,
-    "n_ventanas": 3204,
+    "precision_ventanas": 0.4725,
+    "precision_videos": 0.75,
+    "n_ventanas": 1511,
     "n_videos": 72,
     "por_clase": {
       "saltos_tijera:BIEN": {
-        "precision": 0.6568,
-        "recall": 0.9098,
-        "f1": 0.7629,
-        "soporte": 122
+        "precision": 0.82,
+        "recall": 0.9318,
+        "f1": 0.8723,
+        "soporte": 44
       },
       "saltos_tijera:MAL": {
-        "precision": 0.9317,
-        "recall": 0.6881,
-        "f1": 0.7916,
-        "soporte": 218
+        "precision": 0.9605,
+        "recall": 0.8902,
+        "f1": 0.9241,
+        "soporte": 82
       },
       "sentadilla_propia:BIEN": {
-        "precision": 0.5712,
-        "recall": 0.5358,
-        "f1": 0.5529,
-        "soporte": 726
+        "precision": 0.511,
+        "recall": 0.5256,
+        "f1": 0.5182,
+        "soporte": 352
       },
       "sentadilla_propia:MAL": {
-        "precision": 0.5428,
-        "recall": 0.5729,
-        "f1": 0.5574,
-        "soporte": 686
+        "precision": 0.4851,
+        "recall": 0.4468,
+        "f1": 0.4652,
+        "soporte": 329
       },
       "hombro:BIEN": {
-        "precision": 0.4322,
-        "recall": 0.6048,
-        "f1": 0.5041,
-        "soporte": 706
+        "precision": 0.3919,
+        "recall": 0.5088,
+        "f1": 0.4427,
+        "soporte": 342
       },
       "hombro:MAL": {
-        "precision": 0.4096,
-        "recall": 0.2641,
-        "f1": 0.3211,
-        "soporte": 746
+        "precision": 0.3406,
+        "recall": 0.2597,
+        "f1": 0.2947,
+        "soporte": 362
       }
     },
     "matriz_confusion_ventanas": [
       [
-        111,
-        11,
-        0,
-        0,
-        0,
-        0
-      ],
-      [
-        58,
-        150,
-        0,
-        9,
-        1,
-        0
-      ],
-      [
-        0,
-        0,
-        389,
-        316,
-        14,
-        7
-      ],
-      [
-        0,
-        0,
-        290,
-        393,
+        41,
         3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        73,
+        0,
+        0,
+        0,
         0
       ],
       [
         0,
         0,
-        1,
-        1,
-        427,
-        277
+        185,
+        154,
+        0,
+        13
       ],
       [
         0,
         0,
-        1,
-        5,
-        543,
-        197
+        177,
+        147,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        174,
+        168
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        266,
+        94
       ]
     ],
     "matriz_confusion_videos": [
       [
-        12,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
         1,
+        22,
         0,
         0,
         0,
         0
       ],
       [
-        6,
-        17,
-        0,
-        0,
-        0,
-        0
-      ],
-      [
-        0,
-        0,
-        6,
-        2,
-        1,
-        0
-      ],
-      [
-        0,
-        0,
-        4,
-        5,
-        0,
-        0
-      ],
-      [
-        0,
-        0,
         0,
         0,
         5,
-        4
-      ],
-      [
-        0,
-        0,
-        0,
-        0,
-        7,
-        2
-      ]
-    ]
-  },
-  "test": {
-    "precision_ventanas": 0.6162,
-    "precision_videos": 0.7744,
-    "n_ventanas": 6969,
-    "n_videos": 266,
-    "por_clase": {
-      "saltos_tijera:BIEN": {
-        "precision": 0.7826,
-        "recall": 0.888,
-        "f1": 0.832,
-        "soporte": 920
-      },
-      "saltos_tijera:MAL": {
-        "precision": 0.9089,
-        "recall": 0.7327,
-        "f1": 0.8113,
-        "soporte": 1171
-      },
-      "sentadilla_propia:BIEN": {
-        "precision": 0.5535,
-        "recall": 0.5843,
-        "f1": 0.5685,
-        "soporte": 1080
-      },
-      "sentadilla_propia:MAL": {
-        "precision": 0.5754,
-        "recall": 0.5929,
-        "f1": 0.5841,
-        "soporte": 1248
-      },
-      "hombro:BIEN": {
-        "precision": 0.4909,
-        "recall": 0.7405,
-        "f1": 0.5904,
-        "soporte": 1268
-      },
-      "hombro:MAL": {
-        "precision": 0.4813,
-        "recall": 0.241,
-        "f1": 0.3212,
-        "soporte": 1282
-      }
-    },
-    "matriz_confusion_ventanas": [
-      [
-        817,
-        76,
-        5,
-        21,
-        1,
-        0
-      ],
-      [
-        220,
-        858,
-        34,
-        45,
-        8,
-        6
-      ],
-      [
-        0,
-        0,
-        631,
-        449,
-        0,
-        0
-      ],
-      [
-        6,
-        6,
-        464,
-        740,
-        4,
-        28
-      ],
-      [
-        1,
-        2,
-        4,
-        23,
-        939,
-        299
-      ],
-      [
-        0,
-        2,
-        2,
-        8,
-        961,
-        309
-      ]
-    ],
-    "matriz_confusion_videos": [
-      [
-        84,
-        6,
-        0,
-        2,
-        0,
-        0
-      ],
-      [
-        14,
-        91,
-        4,
-        4,
+        3,
         0,
         1
       ],
       [
         0,
         0,
-        7,
-        8,
-        0,
-        0
-      ],
-      [
-        0,
-        0,
+        4,
         5,
-        10,
         0,
         0
       ],
@@ -282,17 +138,191 @@
         0,
         0,
         0,
-        11,
-        4
+        6,
+        3
       ],
       [
         0,
         0,
         0,
         0,
-        12,
+        6,
         3
       ]
-    ]
+    ],
+    "precision_ejercicio": 0.9868,
+    "precision_calidad_por_ejercicio": {
+      "saltos_tijera": {
+        "ventanas": 0.9048,
+        "videos": 0.9722
+      },
+      "sentadilla_propia": {
+        "ventanas": 0.4949,
+        "videos": 0.5556
+      },
+      "hombro": {
+        "ventanas": 0.3835,
+        "videos": 0.5
+      }
+    }
+  },
+  "test": {
+    "precision_ventanas": 0.6244,
+    "precision_videos": 0.812,
+    "n_ventanas": 3168,
+    "n_videos": 266,
+    "por_clase": {
+      "saltos_tijera:BIEN": {
+        "precision": 0.9247,
+        "recall": 0.8599,
+        "f1": 0.8911,
+        "soporte": 357
+      },
+      "saltos_tijera:MAL": {
+        "precision": 0.8623,
+        "recall": 0.8945,
+        "f1": 0.8781,
+        "soporte": 455
+      },
+      "sentadilla_propia:BIEN": {
+        "precision": 0.5119,
+        "recall": 0.714,
+        "f1": 0.5963,
+        "soporte": 514
+      },
+      "sentadilla_propia:MAL": {
+        "precision": 0.6053,
+        "recall": 0.4182,
+        "f1": 0.4946,
+        "soporte": 605
+      },
+      "hombro:BIEN": {
+        "precision": 0.5179,
+        "recall": 0.5886,
+        "f1": 0.551,
+        "soporte": 615
+      },
+      "hombro:MAL": {
+        "precision": 0.5321,
+        "recall": 0.4534,
+        "f1": 0.4896,
+        "soporte": 622
+      }
+    },
+    "matriz_confusion_ventanas": [
+      [
+        307,
+        49,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        25,
+        407,
+        10,
+        11,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        367,
+        147,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        337,
+        253,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        4,
+        362,
+        246
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        337,
+        282
+      ]
+    ],
+    "matriz_confusion_videos": [
+      [
+        80,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        104,
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        10,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        7
+      ]
+    ],
+    "precision_ejercicio": 0.9845,
+    "precision_calidad_por_ejercicio": {
+      "saltos_tijera": {
+        "ventanas": 0.9039,
+        "videos": 0.9175
+      },
+      "sentadilla_propia": {
+        "ventanas": 0.563,
+        "videos": 0.5667
+      },
+      "hombro": {
+        "ventanas": 0.5238,
+        "videos": 0.5
+      }
+    }
   }
 }
