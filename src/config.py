@@ -97,16 +97,14 @@ EXERCISES = {
     "lagartija": {
         "nombre": "Lagartija",
         "caracteristicas": "2d",
-        "mal": ["elevated hips", "high hips", "hips too low", "hips too high",
-                "hips too high during pushup phase", "butt sinking", "rounded back",
-                "shallow", "shallow pushup", "no pushup", "child pose cheat", "sloppy",
-                "insufficient", "too shallow downward dog", "sitting down", "bent knees",
-                "not finishing the pushup, going straight to downward dog",
-                "not synchronized (down, up, leg)", "not synchronized (down, leg, up)",
-                "not synchronized (down, leg in, up, leg out)", "not bringing leg far enough"],
-        "umbrales_mal": {"rom": 2.0},
-        "bien": ["good form"],
-        "umbrales_bien": {"rom": 4.0},
+        # Criterio de las carpetas good/bad (variante "pushups" de QEVD):
+        # BIEN = baja profundo (deep / 90 degrees) sin errores; MAL = cualquier error.
+        "mal": ["shallow", "insufficient", "butt sinking", "elevated hips", "sloppy",
+                "head down", "moving head", "high hips", "hips too low", "hips too high",
+                "rounded back", "shallow pushup", "no pushup", "child pose cheat", "bent knees"],
+        "umbrales_mal": {},
+        "bien": ["deep", "90 degrees", "good form"],
+        "umbrales_bien": {},
     },
     "zancada": {
         "nombre": "Zancada",
