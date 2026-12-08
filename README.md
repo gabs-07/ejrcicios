@@ -136,19 +136,32 @@ lotes de 64, mínimo 20 épocas y parada temprana con paciencia 15).
 
 ## 6. Resultados actuales (prueba)
 
-| Tarea | Precisión |
-|---|---|
-| Reconocer el ejercicio (3 ejercicios) | **98.5 %** de las ventanas |
-| BIEN/MAL saltos de tijera | **90.4 %** por ventana, 91.8 % por video |
-| BIEN/MAL sentadilla (propia) | 56 % — poco confiable |
-| BIEN/MAL press de hombro (propio) | 52 % — poco confiable |
+Ejercicios: saltos de tijera, sentadilla y lagartija (videos del dataset QEVD).
+La prueba usa el split `test` del JSON: personas distintas a las de entrenamiento.
 
-En sentadilla y hombro, los videos *good* y *bad* casi no se distinguen con
-landmarks 2D/3D: 25 personas, 3 ángulos de cámara y diferencias sutiles. Con
-validación por persona, ninguna variante probada (ventanas de 2–6 s, 3D,
-redes de 16 a 128 neuronas, más regularización) superó ~65 % (sentadilla) y
-~60 % (hombro). Para mejorarlos hacen falta más datos o etiquetas del error
-concreto de cada video (rodillas hacia dentro, codos abiertos, rango incompleto…).
+| Tarea | Por ventana | Por video |
+|---|---|---|
+| Reconocer el ejercicio | 99.1 % | — |
+| BIEN/MAL saltos de tijera | 89.9 % | **94.2 %** |
+| BIEN/MAL sentadilla | 74.6 % | **77.3 %** |
+| BIEN/MAL lagartija | 68.9 % | **71.5 %** |
+
+**Qué detecta bien y qué no** (prueba, por video):
+* Sentadilla: poca profundidad / insuficiente (82–100 %), espalda no recta (77 %),
+  sentadillas correctas (87 %). Falla con "rodillas por delante de los pies" (38 %):
+  ese error ocurre en profundidad y de frente no se ve.
+* Lagartija: poca profundidad, insuficiente y cabeza abajo (100 %), cadera elevada
+  (88 %). Falla más con cadera hundida (59 %) y con las correctas (~60 %): con la
+  cámara en el piso de frente las piernas casi no se ven (visibilidad de tobillos
+  0.13), así que la línea del cuerpo se estima mal.
+
+**Variantes probadas sin mejora en prueba** (mismas personas nunca en entrenamiento
+y prueba): características `invariante`/`todo`, ignorar piernas en lagartija,
+redes de 32 a 128+64 neuronas, más dropout/L2, ventanas de 2–4 s y ensambles de
+5 MLPs. Algunas mejoraban 1–3 puntos en validación cruzada, pero esa validación
+mezcla videos de la misma persona y resulta optimista. Para subir más hacen falta
+más videos de personas distintas (el JSON tiene ~4 100 sentadillas y ~5 700
+lagartijas etiquetadas) o grabaciones laterales para los errores de profundidad.
 
 ## 7. Agregar ejercicios propios
 
